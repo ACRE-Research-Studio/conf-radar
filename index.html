@@ -17,6 +17,7 @@ tbody tr:hover{background:color-mix(in srgb,var(--pill) 45%,transparent)}.nw{whi
 .ck{display:inline-block;max-width:100%;font-size:12px;font-weight:600;line-height:1.35;padding:1px 7px;border-radius:9px;border:1px solid currentColor;margin:2px 0}
 .ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.na{color:var(--mut)}
 .st{font-weight:600;font-size:12.5px}.st-open{color:var(--ok)}.st-call-not-out{color:var(--acc)}.st-closed,.st-held{color:var(--mut)}
+tr.grp td{background:var(--pill);font-size:13px;padding:6px 10px}
 details summary{cursor:pointer;color:var(--mut)}details ul{margin:4px 0;padding-left:18px}small{font-size:12px}footer{margin-top:18px;font-size:12.5px}
 </style></head><body><main>
 <h1>Publication radar</h1>
@@ -263,13 +264,13 @@ details summary{cursor:pointer;color:var(--mut)}details ul{margin:4px 0;padding-
 <i>per volume</i>: past volumes were indexed one at a time, so the next one is not guaranteed. A paper counts only once its record appears in Engineering Village. The matched title is under “notes, dates &amp; sources”.</p>
 <p><b>Online</b>: can an author present online (or in absentia) and still have the paper published? From the official call, registration or author pages on the date shown. Green = yes; amber = yes with a condition to confirm, or only in exceptional cases (e.g. visa refusal); red = must present in person; “not stated” = the pages do not say, so ask the organisers. The “online OK” filter keeps green and conditional rows.</p>
 <p><b>Registration fee</b>: registration only (no travel), copied from each conference's official registration page on the date shown; “not published yet” means the page gives no amount. ≈¥ uses ECB euro reference rates of 30 Nov 2026.</p>
-<p>Built 2026-12-01T14:45:05. Pages checked 2026-12-01T00:01:40. Deadlines come from the official pages cited under each conference; dates marked <i>aggregator</i> are unconfirmed.</p></footer>
+<p>Built 2026-12-01T15:09:10. Pages checked 2026-12-01T00:01:40. Deadlines come from the official pages cited under each conference; dates marked <i>aggregator</i> are unconfirmed.</p></footer>
 <h2 id="jour">SCI / SSCI / A&amp;HCI journals <span class="mut">(56)</span></h2>
 <div class="bar"><select id="jix"><option value="">all indexes</option><option>SCIE</option><option>SSCI</option><option>AHCI</option></select>
 <label><input type="checkbox" id="jfree"> free route only</label><select id="jtp"><option value="">all topics</option><option>IEQ &amp; ventilation</option><option>architecture &amp; building tech</option><option>building physics &amp; daylight</option><option>computational design</option><option>design research, interiors &amp; landscape</option><option>low-carbon, urban &amp; landscape</option></select><input type="search" id="jq" placeholder="search journal"></div>
 <div class="tw"><table id="jt"><colgroup><col style="width:22%"><col style="width:8%"><col style="width:5%"><col style="width:11%"><col style="width:8%"><col style="width:5%"><col style="width:13%"><col style="width:11%"><col style="width:9%"><col style="width:8%"></colgroup>
 <thead><tr><th>Journal</th><th>Index</th><th>JIF</th><th>CAS 2025</th><th>新锐 2026</th><th>Papers / yr</th><th>Review speed</th><th>Cost to publish</th><th>Topics</th><th>Flags</th></tr></thead><tbody>
-<tr data-ix="SCIE" data-t="low-carbon, urban &amp; landscape" data-free="1" data-q="sustainable cities and society elsevier">
+<tr class="grp"><td colspan="10"><b>SCI / SSCI (44), including journals that are also in A&amp;HCI</b></td></tr><tr data-ix="SCIE" data-t="low-carbon, urban &amp; landscape" data-free="1" data-q="sustainable cities and society elsevier">
 <td><a href="https://www.sciencedirect.com/journal/sustainable-cities-and-society"><b>Sustainable Cities and Society</b></a><br><small class="mut">ELSEVIER · ISSN 2210-6707</small>
 <p><small>Urban climate, climate resilience, low-carbon building stock; very competitive.</small></p><details><summary><small>sources</small></summary><p class="mut"><small>group check 2026-10-08 (Web of Science Master Journal List; JIF and CAS / 新锐 zones via LetPub; Elsevier APC price list); checked 8 Oct 2026</small></p></details></td>
 <td><span class="ck ok">SCIE</span> </td><td><b>13.3</b></td>
@@ -533,8 +534,8 @@ details summary{cursor:pointer;color:var(--mut)}details ul{margin:4px 0;padding-
 <td><span class="ck ok">SCIE</span> <span class="ck ok">AHCI</span> </td><td><b>0.6</b></td>
 <td>艺术学 3区 · 建筑学 3区</td><td>艺术学 3区</td><td>37</td>
 <td><small>1st decision <b>3 d</b><br>Review <b><span class="mut">—</span></b><br>Sub → pub <b><span class="mut">—</span></b></small><details><summary><small>figures &amp; sources</small></summary><ul><small><li>1st decision: 3 d <span class="mut">(median; Springer journal page, 1 Dec 2026 · <a href="https://link.springer.com/journal/4">source</a>)</span></li></small></ul></details></td><td><b>Free (subscription route)</b><details><summary><small>details</small></summary><p><small>Publishing is free on the subscription route.</small></p></details></td>
-<td><span class="pill">architecture &amp; building tech</span></td><td></td></tr><tr data-ix="AHCI" data-t="architecture &amp; building tech" data-free="0" data-q="frontiers of architectural research keai publishing ltd">
-<td><a href="https://www.keaipublishing.com/en/journals/frontiers-of-architectural-research/"><b>Frontiers of Architectural Research</b></a><br><small class="mut">KEAI PUBLISHING LTD · ISSN 2095-2635</small>
+<td><span class="pill">architecture &amp; building tech</span></td><td></td></tr><tr class="grp"><td colspan="10"><b>A&amp;HCI only (12): arts &amp; humanities index, not SCI / SSCI</b></td></tr><tr data-ix="AHCI" data-t="architecture &amp; building tech" data-free="0" data-q="frontiers of architectural research keai publishing (elsevier joint venture; on sciencedirect), for higher education press">
+<td><a href="https://www.keaipublishing.com/en/journals/frontiers-of-architectural-research/"><b>Frontiers of Architectural Research</b></a><br><small class="mut">KeAi Publishing (Elsevier joint venture; on ScienceDirect), for Higher Education Press · ISSN 2095-2635</small>
 <p><small>Highest-JIF A&amp;HCI architecture journal; China-based, full OA with APC. A&amp;HCI only, not SCI.</small></p><details><summary><small>sources</small></summary><p class="mut"><small>group check 2026-10-08 (Web of Science Master Journal List; JIF and CAS / 新锐 zones via LetPub; Elsevier APC price list); checked 8 Oct 2026</small></p></details></td>
 <td><span class="ck ok">AHCI</span> </td><td><b>4.4</b></td>
 <td>艺术学 1区 Top</td><td>艺术学 1区 Top</td><td>100</td>
@@ -615,7 +616,7 @@ const q=s=>document.querySelector(s),rows=[...document.querySelectorAll('#ct tbo
 function f(){const ei=q('#fei').checked,op=q('#fop').checked,on=q('#fon').checked,tp=q('#ftp').value,s=q('#fq').value.toLowerCase();
 rows.forEach(r=>{r.hidden=!((!ei||r.dataset.ei==='1')&&(!op||r.dataset.st==='open')&&(!on||r.dataset.on==='1')&&(!tp||r.dataset.t.split('|').includes(tp))&&(!s||r.dataset.q.includes(s)))})}
 ['#fei','#fop','#fon','#ftp','#fq'].forEach(id=>q(id).addEventListener('input',f));f();
-const jrows=[...document.querySelectorAll('#jt tbody tr')];
+const jrows=[...document.querySelectorAll('#jt tbody tr:not(.grp)')];
 function jf(){const ix=q('#jix').value,fr=q('#jfree').checked,tp=q('#jtp').value,s=q('#jq').value.toLowerCase();
 jrows.forEach(r=>{r.hidden=!((!ix||r.dataset.ix.includes(ix))&&(!fr||r.dataset.free==='1')&&(!tp||r.dataset.t.split('|').includes(tp))&&(!s||r.dataset.q.includes(s)))})}
 ['#jix','#jfree','#jtp','#jq'].forEach(id=>q(id).addEventListener('input',jf));jf();
